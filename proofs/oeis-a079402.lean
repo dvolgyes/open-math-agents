@@ -3,7 +3,10 @@ import Mathlib
 
 /-! Sections from YoungDiagram.card_transpose through TauCeti.standardCount_mul_prod_hookLength are
 copied from TauCetiProject/TauCeti (commit cf3aa02a, Apache-2.0), backported to Lean v4.33.1 /
-Mathlib 0df444a. The bijection with pairs of square tableaux (namespace A079402) is new. -/
+Mathlib 0df444a. The bijection with pairs of square tableaux (namespace A079402) is new.
+Copyright (c) 2026 The Tau Ceti contributors; Copyright (c) 2026 Tau Ceti. All rights reserved.
+Released under Apache 2.0 license (https://www.apache.org/licenses/LICENSE-2.0).
+Authors of the copied sections: The Tau Ceti contributors. Modified for the backport. -/
 
 /-- Absent from the pinned Mathlib; added for the TauCeti backport. -/
 @[simp] theorem YoungDiagram.card_transpose (μ : YoungDiagram) : μ.transpose.card = μ.card := by
